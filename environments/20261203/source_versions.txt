@@ -1,0 +1,22 @@
+Environment recovery date: 2026-12-03
+
+========== OFFICIAL SOURCE COMMITS ==========
+RF-Mem-official
+https://github.com/Applied-Machine-Learning-Lab/ICLR2026_RF-Mem.git
+d6a2cb3416e8320bcb1439921d319729aeccec8e
+
+HeLa-Mem-official
+https://github.com/ReinerBRO/HeLa-Mem.git
+68f19b3fac8c6156570d5aeb3a7a3e8f3ba7cb04
+
+SeCom-official
+https://github.com/microsoft/SeCom.git
+1738e563b5dc7c51df762247e3d0379f1132ad23
+
+========== REPRODUCTION ARCHIVE ==========
+727b2dc49afa1aeda9ccfe01229ec6a2687eea4a
+
+========== PYTHON VERSIONS ==========
+Python 3.10.22
+Python 3.10.22
+Python 3.10.22
