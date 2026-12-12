@@ -1,0 +1,11 @@
+{
+  "dataset": "32k",
+  "model": "gpt-4.1-mini",
+  "total": 589,
+  "correct": 366,
+  "incorrect": 223,
+  "accuracy": 0.6213921901528013,
+  "missing": 0,
+  "duplicate_ids": 0,
+  "empty_responses": 0
+}
