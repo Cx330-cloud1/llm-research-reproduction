@@ -1,0 +1,59 @@
+{
+  "method": "SCM",
+  "dataset": "PersonaMem-1M",
+  "setting": "compatibility",
+  "text_llm": "gpt-4o-mini",
+  "embedding": "Contriever",
+  "similar_top_k": 6,
+  "max_history_tokens": 2500,
+  "max_previous_turn_tokens": 500,
+  "questions": 2674,
+  "correct": 1020,
+  "overall_accuracy": 0.381451009723261,
+  "unparsed": 0,
+  "controller_triggered": 7,
+  "per_question_type": {
+    "suggest_new_ideas": {
+      "correct": 177,
+      "total": 727,
+      "unparsed": 0,
+      "accuracy": 0.24346629986244842
+    },
+    "recall_user_shared_facts": {
+      "correct": 81,
+      "total": 144,
+      "unparsed": 0,
+      "accuracy": 0.5625
+    },
+    "acknowledge_latest_user_preferences": {
+      "correct": 288,
+      "total": 768,
+      "unparsed": 0,
+      "accuracy": 0.375
+    },
+    "provide_preference_aligned_recommendations": {
+      "correct": 113,
+      "total": 280,
+      "unparsed": 0,
+      "accuracy": 0.4035714285714286
+    },
+    "generalizing_to_new_scenarios": {
+      "correct": 89,
+      "total": 295,
+      "unparsed": 0,
+      "accuracy": 0.3016949152542373
+    },
+    "track_full_preference_updates": {
+      "correct": 111,
+      "total": 225,
+      "unparsed": 0,
+      "accuracy": 0.49333333333333335
+    },
+    "revisit_reasons_behind_preference_updates": {
+      "correct": 161,
+      "total": 235,
+      "unparsed": 0,
+      "accuracy": 0.6851063829787234
+    }
+  }
+}

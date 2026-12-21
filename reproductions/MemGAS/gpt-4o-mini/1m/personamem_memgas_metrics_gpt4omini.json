@@ -1,0 +1,67 @@
+{
+  "benchmark": "PersonaMem-1M",
+  "method": "MemGAS",
+  "retrieval_parameters": {
+    "topk_sessions": 3,
+    "num_seednodes": 15,
+    "mem_threshold": 30,
+    "n_components": 2,
+    "damping": 0.1,
+    "temp": 0.2
+  },
+  "generator": {
+    "model": "gpt-4o-mini",
+    "filter_max_new_tokens": 4000,
+    "filter_adaptive_max_new_tokens": 16000,
+    "answer_max_new_tokens": 512,
+    "answer_adaptive_max_new_tokens": 8192,
+    "temperature": 0
+  },
+  "compatibility_notes": [
+    "GPT-4o-mini used for memory construction, filtering and generation",
+    "PersonaMem has no real session/question date; unavailable date fields omitted",
+    "official generation_multigran.py duplicates the same filtered response topk times in stage 2; this benchmark includes the filtered response once",
+    "PersonaMem-v1 MCQ answer interface and extraction logic used for final ACC"
+  ],
+  "total": 2674,
+  "correct": 751,
+  "overall_accuracy": 0.28085265519820496,
+  "unparsed": 3,
+  "per_question_type": {
+    "acknowledge_latest_user_preferences": {
+      "total": 768,
+      "correct": 128,
+      "accuracy": 0.16666666666666666
+    },
+    "generalizing_to_new_scenarios": {
+      "total": 295,
+      "correct": 54,
+      "accuracy": 0.18305084745762712
+    },
+    "provide_preference_aligned_recommendations": {
+      "total": 280,
+      "correct": 78,
+      "accuracy": 0.2785714285714286
+    },
+    "recall_user_shared_facts": {
+      "total": 144,
+      "correct": 41,
+      "accuracy": 0.2847222222222222
+    },
+    "revisit_reasons_behind_preference_updates": {
+      "total": 235,
+      "correct": 128,
+      "accuracy": 0.5446808510638298
+    },
+    "suggest_new_ideas": {
+      "total": 727,
+      "correct": 216,
+      "accuracy": 0.297111416781293
+    },
+    "track_full_preference_updates": {
+      "total": 225,
+      "correct": 106,
+      "accuracy": 0.4711111111111111
+    }
+  }
+}
