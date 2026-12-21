@@ -1,0 +1,32 @@
+[
+  {
+    "method": "SCM",
+    "dataset": "32k",
+    "questions": 589,
+    "correct": 317,
+    "accuracy": 0.5382003395585738,
+    "unparsed": 0,
+    "unique_question_ids": 589,
+    "audit": "PASS"
+  },
+  {
+    "method": "SCM",
+    "dataset": "128k",
+    "questions": 2727,
+    "correct": 1255,
+    "accuracy": 0.4602126879354602,
+    "unparsed": 1,
+    "unique_question_ids": 2727,
+    "audit": "PASS"
+  },
+  {
+    "method": "SCM",
+    "dataset": "1M",
+    "questions": 2674,
+    "correct": 1020,
+    "accuracy": 0.381451009723261,
+    "unparsed": 0,
+    "unique_question_ids": 2674,
+    "audit": "PASS"
+  }
+]
